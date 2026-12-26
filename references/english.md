@@ -1,6 +1,6 @@
-# Write in English
+# Revise in English
 
-Look for a paragraph in the author's draft that already works. Read it beside a comparable passage in a paper the author admires. Notice how much knowledge each assumes, who performs the actions, which terms recur and where the authors put their citations. Keep the author's voice where the two differ, subject to the conventions of the venue.
+Start with a passage the author wrote, edited or explicitly endorsed. Compare it with a similar passage from the field. Notice what readers are expected to know, who performs the actions and where the authors put their citations. If the only prose comes from an AI draft, use a trial edit to learn which choices the author wants to keep.
 
 ## Give the reader a useful title
 
@@ -48,7 +48,7 @@ In a manuscript, cite the papers at the design choices they document. Keep the s
 
 ## Match the strength of the claim
 
-Use “we” for the authors' own work where customary. Use a named study or an adjacent citation for someone else's finding. A survey author can say “we estimate” when calculating a quantity from published data. “We observed” would suggest access to observations the authors may never have seen.
+Check who did the work before keeping “we” from an AI draft. Use it for the authors' own work where customary. Use a named study or an adjacent citation for someone else's finding. A survey author can say “we estimate” when calculating a quantity from published data. “We observed” would suggest access to observations the authors may never have seen.
 
 Cut a hedge by recovering its scope. “On questions with a correct article in the candidate set, reranking raised top-one recall” tells the reader where the comparison applies. Keep “may” in a proposed explanation when the study did not test it. Resist the urge to vary “passage” with “material,” “content” and “context” when the referent stays the same.
 

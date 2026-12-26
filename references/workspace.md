@@ -55,10 +55,12 @@ P01	Title of the selected study	Source URL or DOI	originals/P01.pdf
 4. Reconcile the whole selected list against local files **before frequency analysis**. If an item is missing or unusable, try another accessible full text of the correct version. Keep its entry pending. Ask for the missing file or use Plan to agree on a replacement or revised set. Do not silently drop items, report a partial set as complete or count abstracts as substitutes for full papers.
 5. Once the collection is complete, extract each relevant section as one plain UTF-8 file named after its ID. Keep one paper per file. If a genre omits an abstract, record that fact. Analyze a section only against papers that contain it and report that section's denominator. See [Compare usage](usage.md).
 
-## Choose where to write
+## Choose where to revise
 
-Respect the approved format. For an existing Word document, history journal template or other non-LaTeX project, use its native workflow. If the format is still open and the choice matters, settle it in Plan.
+For a trial in chat, present the comparison there and leave the source files unchanged. Access to a project for reading does not authorize a trial in the live document.
+
+For an approved file edit, respect the agreed format. For an existing Word document, history journal template or other non-LaTeX project, use its native workflow. If the format is still open and the choice matters, settle it in Plan.
 
 For LaTeX, identify the root file, engine, bibliography tool and any project-specific build instructions. Check the required executables in the local environment, for example `latexmk`, `xelatex`, `lualatex`, `pdflatex`, `bibtex` or `biber`. A missing convenience command alone need not prevent a local build. Use a working local setup unless the author selected Overleaf explicitly. If there is no usable local LaTeX environment, use the attached Overleaf project in Chrome. Leave installations and changes to the author's setup out of the writing task.
 
-After approval, reread the latest source before changing it. For Overleaf, verify the project and main file, check for new human edits and preserve the previous version. Reconcile conflicting changes with the author. Edit the agreed files, read them back, compile and examine errors, citations, fonts, figures and page breaks. Verify the output from the environment actually used. Report any unavailable check accurately. Writing access alone does not authorize submission, a public link or inviting collaborators.
+Before a wider revision, reread the latest source and the feedback on the trial. Check that the approved scope covers the files you will edit. For Overleaf, verify the project and main file, check for new human edits and preserve the previous version. Reconcile conflicting changes with the author. Edit the agreed files, read them back, compile and examine errors, citations, fonts, figures and page breaks. Verify the output from the environment actually used. Report any unavailable check accurately. Writing access alone does not authorize submission, a public link or inviting collaborators.

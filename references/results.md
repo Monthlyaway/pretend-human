@@ -8,6 +8,8 @@ Start with a question someone might change their mind about. Read the caption, l
 
 **Locate the uncertainty.** Use the interval or test for the contrast in question when available. An observed difference can be reported directly. Carry uncertainty into the sentence that generalizes it. If there is no appropriate test, avoid a claim of statistical significance.
 
+**Separate calculation from interpretation.** In an approved revision, you can report a quantity reproducible from the sources. Identify the inputs and indicate rounding. If the edit introduces a new research conclusion or explains why the difference arose, keep it outside the manuscript until the evidence supports it and the author confirms it.
+
 The first three examples use published results. The calculations illustrate decisions a writer can make. Use the sources and data of the paper in front of you.
 
 ## Which baseline answers the question?

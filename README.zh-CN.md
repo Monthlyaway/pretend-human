@@ -11,25 +11,29 @@
   <a href="README.md"><img src="https://img.shields.io/badge/README-English-18181b?style=flat" alt="English README" /></a>
 </p>
 
-**pretend-human（假装自己是人）** 是一个帮你和 Codex 一起写论文的 Skill，适用于不同学科、体裁和语言。
+**Auto Research 写完了论文。你读了两段，心想「我什么时候这么说话了？」**
 
-- **先商量，再动笔。** 定好论文要回答什么问题、哪些段落要保留、写到哪里停下来给你看。
-- **看看同行怎么写。** 找出同类论文经常用、你的稿子里却很少见的表达。
-- **保留自己的写法。** 告诉 Codex 你喜欢哪一段、为什么喜欢，哪些写法值得沿用。
+**pretend-human（假装自己是人）** 是一个给 AI 论文初稿做深度学术润色的 Codex Skill。它先试改几段，听你说哪里改对了、哪里把话说过了，再按你的偏好调整全文的结构、论证和措辞。
+
+适用于不同学科、体裁和语言。带上整篇初稿，或者只带一段你怎么看都不顺眼的文字。还在选题或准备从零起草时，可以先用 **Plan**。
 
 ## 别念表了，审稿人识字
 
-假设你有一张文字识别结果表，想在表格下方加一句分析。
-
-**初稿**
+**AI 初稿**
 
 > 如表 3 所示，系统 A 的识别准确率为 90%，系统 B 为 92%。
 
-**你追问了一句「多出来的两个百分点，来自哪些页面？」**
+**你的批注**
+
+> 表我看了。多出来的两个百分点，来自哪些页面？
+
+**试改**
 
 > 多栏版面的文字只占总行数的五分之一，系统 B 领先的 2 个百分点却全部来自这些页面。
 
-这里用的是示例数据。[实验分析指南](references/results.md) 里还有三组取自已发表论文的例子，可以对着原表复算。
+这个判断可以用动图里的示例数据复算。在 800 行单栏文字上，两套系统打平。在 200 行多栏文字上，系统 B 的准确率高出 10 个百分点，多认对了 20 行，恰好占全部 1,000 行的 2%。至于哪个模块起了作用，表 3 回答不了。
+
+如果你说「结果部分就这么写，摘要里别展开」，Codex 会把这条偏好记在对应的章节里。你可以先看一段改得怎么样，再决定是否继续。
 
 ## 快速开始
 
@@ -47,20 +51,23 @@ git clone https://github.com/Monthlyaway/pretend-human.git "$HOME\.codex\skills\
 git clone https://github.com/Monthlyaway/pretend-human.git ~/.codex/skills/pretend-human
 ```
 
-如果设置过 `CODEX_HOME`，请改用该目录下的 `skills` 文件夹。新建一个 Codex 对话，附上草稿或笔记，就可以这样开始。
+如果设置过 `CODEX_HOME`，请改用该目录下的 `skills` 文件夹。新建一个 Codex 对话，附上初稿，有原始资料或自己的旧作也可以一起附上。
 
 ```text
 $pretend-human
-我在写一篇历史学论文。引言是从一则日记写起好，还是先介绍史学界的争论？
-先和我一起定引言的思路，其他章节保持原样。
+这是 Auto Research 写的历史学论文。引言把前人的观点列了两页，
+到第三页才提到我最在意的那封信。先用 Plan 和我商量怎么改。
+试改一段给我看，等我反馈再改全文。
 ```
 
-## 一轮协作怎么进行
+## 一轮润色怎么进行
 
-1. **确定范围。** 每轮都从 Plan 开始。只查文献、试写一段，还是完成整篇初稿，由你决定。你确认计划后，Codex 才会动手。
-2. **收齐文献。** Codex 在 Chrome 中用 [Semantic Scholar](https://www.semanticscholar.org/) 检索，将选定的同类论文全文存入单独目录。遇到缺失的全文，会等你补充或商定替代文献后再统计。
-3. **比较用词。** 随附的 Python 3 脚本按章节统计词语和搭配的频次，以及有多少篇论文用过这些表达。还没动笔时可以先看同行的用法，已有草稿时还可以对比修改前后。
-4. **交给你审阅。** Codex 按约定交回本轮成果。LaTeX 项目优先在本地编译，本地环境不可用时使用 Chrome 中的 [Overleaf](https://www.overleaf.com/)。需要访问网页时，登录相应网站并把标签页附加到聊天框即可。
+1. **先读稿，和你定范围。** 每轮修改都先走 Plan。只改摘要就只动摘要。你确认计划后，Codex 才会开始执行。
+2. **看看同行怎么写。** 在 Chrome 中用 [Semantic Scholar](https://www.semanticscholar.org/) 查找同领域、同体裁、同语言的论文。把选定的全文收齐到单独目录后，再分章节比较词频、搭配和上下文。
+3. **试改后停下来。** 没有个人样稿时，Codex 会挑出有代表性的段落，给你看原文、改稿和修改理由。你可以直接划掉一句话，也可以告诉它哪些写法值得保留。AI 初稿里反复出现的句式，不能代表你的偏好。
+4. **按反馈改全文。** 你在 Plan 里确认范围后，Codex 可以重排章节、删去空话、补上原有证据直接支持的分析。新的研究结论会单独拿出来和你核对。交稿前，再检查受影响的引用、数字和术语。
+
+LaTeX 项目优先在本地编译。缺少本地环境时，使用 Chrome 中的 [Overleaf](https://www.overleaf.com/)。需要访问网页时，登录相应网站，把标签页附加到聊天框即可。
 
 ## 进一步了解
 
@@ -69,8 +76,8 @@ $pretend-human
   - [Chrome、参考文献与写作环境](references/workspace.md)
   - [用词对照方法](references/usage.md)
   - [词频分析脚本](scripts/compare_usage.py)
-- 论文写作
-  - [写作与修订](references/writing.md)
-  - [实验结果分析](references/results.md)
-  - [中文论文写作](references/chinese.md)
-  - [Writing in English](references/english.md)
+- 学术润色
+  - [试改与全文修订](references/writing.md)
+  - [怎样读表，附三组可复算的论文实例](references/results.md)
+  - [润色中文论文](references/chinese.md)
+  - [Revise in English](references/english.md)
