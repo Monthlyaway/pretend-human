@@ -1,0 +1,4 @@
+interface:
+  display_name: "假装自己是人"
+  short_description: "先用 Plan 对齐作者偏好，再检索文献、分析用词，协作完成各学科论文。"
+  default_prompt: "请用 $pretend-human 和我一起写论文。先进入 $plan:plan，结合现有材料确认我的偏好和本轮范围，等我同意后再动笔。"
