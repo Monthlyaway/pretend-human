@@ -11,8 +11,6 @@
   <a href="README.md"><strong>简体中文</strong></a>
 </p>
 
-**Your paper is due tomorrow. The draft says “it is worth noting” 17 times.**
-
 **pretend-human** is a Codex skill for deep academic editing of AI-generated papers. Attach your Auto Research draft and the assignment brief. Codex looks for filler, gaps in the argument and citations that don’t support the text, then shows you a sample edit.
 
 You don’t need to describe your writing style. Select `$pretend-human` and ask.

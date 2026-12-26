@@ -11,8 +11,6 @@
   <a href="README.en.md"><strong>English</strong></a>
 </p>
 
-**论文明天交，初稿里还有 17 个「综上所述」。**
-
 **pretend-human（假装自己是人）** 是一个给 AI 论文初稿做深度润色的 Codex Skill。把 Auto Research 写的初稿和作业要求附上，它会找出重复的套话、没讲清楚的论证和对不上原文的引用，先改一段给你看。
 
 你不用先想好要什么文风。选中 `$pretend-human`，说一句就行。

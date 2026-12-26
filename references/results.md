@@ -1,7 +1,5 @@
 # Read the results
 
-**别念表了，审稿人识字。** 给读者一个看完表格仍然需要作者解释的发现。
-
 Start with a question someone might change their mind about. Read the caption, labels, notes and evaluation protocol before selecting the numbers. If the only conclusion is that one cell is larger than another, try a different comparison or shorten the passage.
 
 **Choose a fair comparison.** Look first for the same cases under different conditions. Check the split, model, corpus, metric definition and unit of analysis. If two studies changed several of these at once, describe the difference in design. Reserve a ranking for results that support one.
